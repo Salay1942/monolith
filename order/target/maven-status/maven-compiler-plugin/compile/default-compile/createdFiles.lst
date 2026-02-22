@@ -1,0 +1,3 @@
+org/example/Main.class
+com/example/shop/order/internal/OrderService.class
+com/example/shop/order/api/OrderPublicController.class
